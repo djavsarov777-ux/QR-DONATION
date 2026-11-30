@@ -2,60 +2,59 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>תרומה מהלב</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>תרומה מכל הלב ❤️</title>
 <style>
+* {
+  box-sizing: border-box;
+}
 body {
   margin: 0;
+  padding: 30px 15px;
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #e0f7fa, #fce4ec, #fff8e1);
   text-align: center;
   color: #333;
-  padding: 30px 15px;
+  background: linear-gradient(135deg, #e0f7fa, #fce4ec, #fff8e1);
 }
-
 .container {
   max-width: 500px;
   margin: auto;
   background: white;
   padding: 30px 20px;
   border-radius: 25px;
-  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
 }
-
 h1 {
   color: #008b95;
   font-size: 32px;
 }
-
 .message {
   font-size: 22px;
   line-height: 1.8;
   color: #444;
 }
-
 .qr {
-  width: 90%;
+  display: block;
+  width: 100%;
   max-width: 320px;
+  height: auto;
   margin: 25px auto;
-  border-radius: 15px;
+  border-radius: 12px;
 }
-
 .thanks {
   color: #d63384;
   font-size: 24px;
   font-weight: bold;
+  line-height: 1.7;
 }
-
 .footer {
   margin-top: 20px;
   color: #777;
   font-size: 16px;
+  line-height: 1.6;
 }
 </style>
 </head>
-
 <body>
 
 <div class="container">
@@ -68,12 +67,16 @@ h1 {
 היא עוד חיוך, עוד תקווה,
 <br>
 ועוד לב שיכול לשמוח.
-<br><br>
-כל עזרה, קטנה או גדולה,
-נוגעת בי ועוזרת לי להמשיך.
 </p>
 
-<img src="qr.png" class="qr" alt="קוד QR לתרומה">
+<p class="message">
+כל עזרה, קטנה או גדולה,
+נוגעת בלב ועושה הבדל אמיתי.
+</p>
+
+<img src="qr.png"
+     class="qr"
+     alt="קוד QR לתרומה באמצעות Bit">
 
 <p class="thanks">
 תודה מכל הלב על הנתינה,
@@ -85,6 +88,5 @@ h1 {
 </div>
 
 </div>
-
 </body>
 </html>
